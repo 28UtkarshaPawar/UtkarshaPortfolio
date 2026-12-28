@@ -11,9 +11,10 @@ I am a Computer Engineering graduate and currently pursuing the **CDAC High Perf
 ## About Me
 
 I am an aspiring Software Developer interested in Python development, Backend Development, Artificial Intelligence, and High Performance Computing. I enjoy learning new technologies and building practical projects.
-## Portfolio Preview
 
-![Portfolio About mepage](about me.png)
+## About Me Preview
+
+![Portfolio About Me](<about me.png>)
 
 ## Technical Skills
 

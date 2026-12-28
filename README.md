@@ -13,7 +13,7 @@ I am a Computer Engineering graduate and currently pursuing the **CDAC High Perf
 I am an aspiring Software Developer interested in Python development, Backend Development, Artificial Intelligence, and High Performance Computing. I enjoy learning new technologies and building practical projects.
 ## Portfolio Preview
 
-![Portfolio Aboutpage](about me.png)
+![Portfolio About mepage](about me.png)
 
 ## Technical Skills
 
@@ -26,7 +26,7 @@ I am an aspiring Software Developer interested in Python development, Backend De
 
 ## Portfolio Preview
 
-![Portfolio skillpage](technical skills.png)
+![Portfolio technical skillpage](technical skills.png)
 
 ## Projects
 
@@ -56,7 +56,7 @@ MMIT, Pune
 - Linux and Cloud Computing
 ## Portfolio Preview
 
-![Portfolio Educationpage](education.png)
+![Portfolio educationpage](education.png)
 
 ## Portfolio Preview
 

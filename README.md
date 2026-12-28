@@ -11,6 +11,9 @@ I am a Computer Engineering graduate and currently pursuing the **CDAC High Perf
 ## About Me
 
 I am an aspiring Software Developer interested in Python development, Backend Development, Artificial Intelligence, and High Performance Computing. I enjoy learning new technologies and building practical projects.
+## Portfolio Preview
+
+![Portfolio Aboutpage](about me.png)
 
 ## Technical Skills
 
@@ -21,6 +24,10 @@ I am an aspiring Software Developer interested in Python development, Backend De
 - **Tools:** Git, GitHub, Linux
 - **Core Concepts:** OOP, DSA, DBMS, REST APIs
 
+## Portfolio Preview
+
+![Portfolio skillpage](technical skills.png)
+
 ## Projects
 
 ### 1. Canteen Management System
@@ -30,6 +37,10 @@ A web-based application developed using Python and Django with features includin
 
 ### 2. Personal Portfolio Website
 A personal portfolio website built using Django to showcase my skills, projects, and professional profile.
+
+## Portfolio Preview
+
+![Portfolio projectpage](project.png)
 
 ## Education
 
@@ -43,7 +54,13 @@ MMIT, Pune
 - Parallel Programming
 - Artificial Intelligence and Machine Learning
 - Linux and Cloud Computing
+## Portfolio Preview
 
+![Portfolio Educationpage](education.png)
+
+## Portfolio Preview
+
+![Portfolio contactpage](contact me.png)
 ## Connect With Me
 
 - **GitHub:** https://github.com/28UtkarshaPawar

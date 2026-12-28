@@ -26,7 +26,7 @@ I am an aspiring Software Developer interested in Python development, Backend De
 
 ## Portfolio Preview
 
-![Portfolio technical skillpage](technical skills.png)
+![Portfolio Technical Skills](technical%20skills.png)
 
 ## Projects
 
@@ -60,7 +60,7 @@ MMIT, Pune
 
 ## Portfolio Preview
 
-![Portfolio contactpage](contact me.png)
+![Portfolio Contact Page](contact%20me.png)
 ## Connect With Me
 
 - **GitHub:** https://github.com/28UtkarshaPawar

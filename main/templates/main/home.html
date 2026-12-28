@@ -1,0 +1,804 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Utkarsha Pawar | Software Developer</title>
+
+    <link rel="stylesheet"
+          href="{% static 'main/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    
+<header class="navbar">
+
+    <div class="logo">UP</div>
+
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="/media/resume/Utkarsha_Pawar_Resume.pdf"
+       class="resume-btn"
+       download>
+        Resume ↓
+    </a>
+
+</header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hello">Hello, I'm</p>
+
+            <h1>Utkarsha Pawar</h1>
+
+            <h2>Software Developer</h2>
+
+            <p class="description">
+                Building intelligent solutions with
+                Python, Django and HPC expertise.
+            </p>
+
+            <div class="hero-buttons">
+    <a href="#projects" class="primary-btn">
+        Explore My Work →
+    </a>
+
+    <a href="/media/resume/Utkarsha_Pawar_Resume.pdf"
+       class="secondary-btn"
+       download>
+        Download Resume ↓
+    </a>
+</div>
+
+        </div>
+
+
+        <!-- Coding Illustration -->
+        <div class="hero-visual">
+
+            <div class="laptop">
+
+                <div class="laptop-screen">
+                    <span>&lt;/&gt;</span>
+                </div>
+
+                <div class="laptop-base"></div>
+
+            </div>
+
+            <div class="glow"></div>
+
+        </div>
+
+    </section>
+
+    
+<!-- About Section -->
+
+<section class="about" id="about">
+
+    <div class="section-heading">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-content">
+
+            <h3>I'm Utkarsha Pawar</h3>
+
+            <h4>Software Developer | Python Developer</h4>
+
+            <p>
+                I am a Computer Engineering graduate with
+                an interest in software development, backend
+                technologies and problem-solving.
+            </p>
+
+            <p>
+                Currently, I am pursuing the CDAC High
+                Performance Computing and Artificial
+                Intelligence (HPC-AI) program, where I am
+                developing knowledge of parallel computing,
+                Linux, AI and high-performance systems.
+            </p>
+
+            <p>
+                I enjoy learning new technologies and building
+                practical applications. My goal is to develop
+                efficient, scalable and reliable software solutions.
+            </p>
+
+            <div class="about-details">
+
+                <div class="detail-item">
+                    <span>Education</span>
+                    <strong>BE Computer Engineering</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Current Learning</span>
+                    <strong>CDAC HPC-AI</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Primary Language</span>
+                    <strong>Python</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>Interests</span>
+                    <strong>Backend Development, HPC & AI</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-card">
+
+            <div class="about-icon">&lt;/&gt;</div>
+
+            <h3>Learning. Building. Growing.</h3>
+
+            <p>
+                Exploring technology and turning ideas
+                into practical solutions.
+            </p>
+
+            <div class="about-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>HPC</span>
+                <span>AI/ML</span>
+                <span>C++</span>
+                <span>Linux</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- Technical Skills Section -->
+<section class="skills-section" id="skills">
+
+    <div class="section-heading">
+        <p class="section-label">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-box">
+            <div class="skill-icon">⌨</div>
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>Java</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-icon">🌐</div>
+            <h3>Web & Backend</h3>
+            <div class="skill-tags">
+                <span>Django</span>
+                <span>Flask</span>
+                <span>REST APIs</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-icon">🧠</div>
+            <h3>AI & Machine Learning</h3>
+            <div class="skill-tags">
+                <span>Machine Learning</span>
+                <span>NLP</span>
+                <span>LLMs</span>
+                <span>Scikit-learn</span>
+                <span>TensorFlow</span>
+                <span>Prompt Engineering</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-icon">📊</div>
+            <h3>Data Analysis</h3>
+            <div class="skill-tags">
+                <span>NumPy</span>
+                <span>Pandas</span>
+                <span>EDA</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-icon">⚡</div>
+            <h3>HPC & Systems</h3>
+            <div class="skill-tags">
+                <span>Linux</span>
+                <span>OpenMP</span>
+                <span>MPI</span>
+                <span>Parallel Computing</span>
+                <span>Docker</span>
+                <span>OpenStack</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <div class="skill-icon">🛠</div>
+            <h3>Database & Tools</h3>
+            <div class="skill-tags">
+                <span>SQL</span>
+                <span>SQLite</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>PyCharm</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section class="projects-section" id="projects">
+
+    <div class="section-heading">
+        <p class="section-label">MY RECENT WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- Project 1: AutoScale AI -->
+        <div class="project-card">
+            <div class="project-number">01 / HPC & AI</div>
+
+            <h3>AutoScale AI</h3>
+
+            <p class="project-subtitle">
+                Intelligent HPC Cluster Monitoring and Workload Distribution
+            </p>
+
+            <p class="project-description">
+                Developed an HPC cluster architecture with one master node
+                and three compute nodes. The system monitors node workloads
+                and distributes image-processing tasks. A dashboard displays
+                cluster information, while a Telegram bot sends notifications
+                about cluster status and changes.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>HPC</span>
+                <span>Machine Learning</span>
+                <span>Linux</span>
+                <span>Telegram Bot</span>
+            </div>
+
+            <a href="#" class="project-link">
+                GitHub Repository →
+            </a>
+        </div>
+
+
+        <!-- Project 2: Canteen Management -->
+        <div class="project-card">
+            <div class="project-number">02 / WEB DEVELOPMENT</div>
+
+            <h3>Canteen Management System</h3>
+
+            <p class="project-subtitle">
+                Web-Based Canteen Ordering and Management Application
+            </p>
+
+            <p class="project-description">
+                Developed a Django-based application to simplify canteen
+                ordering and management. Features include user authentication,
+                role-based access, order management, an AI chatbot and
+                payment gateway integration.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>SQLite</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="https://github.com/28UtkarshaPawar/The-Canteen-Management-System"
+   class="project-link"
+   target="_blank"
+   rel="noopener noreferrer">
+    View on GitHub →
+</a>
+        </div>
+
+
+        <!-- Project 3: Parallel Matrix Multiplication -->
+        <div class="project-card">
+            <div class="project-number">03 / PARALLEL COMPUTING</div>
+
+            <h3>Parallel Matrix Multiplication</h3>
+
+            <p class="project-subtitle">
+                Parallel Processing using OpenMP
+            </p>
+
+            <p class="project-description">
+    Implemented serial and OpenMP-based parallel matrix multiplication
+    using C++. Benchmarked different matrix sizes and thread counts,
+    compared execution time, and analysed speedup and parallel
+    efficiency using performance graphs.
+</p>
+
+            <div class="project-tags">
+                <span>C++</span>
+                <span>OpenMP</span>
+                <span>Linux</span>
+                <span>Parallel Computing</span>
+            </div>
+
+            <a href="https://github.com/28UtkarshaPawar/Matrix-Multiplication-OpenMP"
+   class="project-link"
+   target="_blank"
+   rel="noopener noreferrer">
+    View on GitHub →
+</a>
+
+            
+        </div>
+
+
+        <!-- Project 4: Personal Portfolio -->
+        <div class="project-card">
+            <div class="project-number">04 / WEB DEVELOPMENT</div>
+
+            <h3>Personal Developer Portfolio</h3>
+
+            <p class="project-subtitle">
+                Responsive Portfolio Website using Django
+            </p>
+
+            <p class="project-description">
+                Building a personal portfolio website to showcase my
+                technical skills, education, projects and professional
+                background. The website uses Django for backend development
+                with HTML, CSS and JavaScript for the user interface.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>SQLite</span>
+            </div>
+
+            <a href="#" class="project-link">
+                GitHub Repository →
+            </a>
+
+            <p class="project-status">In Progress</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Education Section -->
+<section class="education-section" id="education">
+
+    <div class="section-heading">
+        <p class="section-label">MY ACADEMIC BACKGROUND</p>
+        <h2>My <span>Education</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="education-timeline">
+
+        <!-- Education 1 -->
+        <div class="education-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="education-card">
+                <span class="education-year">Graduated 2025</span>
+
+                <h3>Bachelor of Engineering</h3>
+
+                <h4>Computer Engineering</h4>
+
+                <p class="education-institute">
+                    MMIT, Lohgaon, Pune
+                </p>
+
+                <p class="education-description">
+                    Completed a Bachelor's degree in Computer Engineering,
+                    developing a foundation in programming, data structures,
+                    databases, software development and computer networks.
+                </p>
+
+                <div class="education-tags">
+                    <span>Computer Engineering</span>
+                    <span>Software Development</span>
+                    <span>Programming</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Education 2 -->
+        <div class="education-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="education-card">
+                <span class="education-year">July 2026 – Present</span>
+
+                <h3>CDAC – HPC-AI</h3>
+
+                <h4>High Performance Computing and Artificial Intelligence</h4>
+
+                <p class="education-institute">
+                    Centre for Development of Advanced Computing (C-DAC)
+                </p>
+
+                <p class="education-description">
+                    Pursuing advanced training in High Performance Computing
+                    and Artificial Intelligence, covering parallel computing,
+                    Linux, AI, machine learning and high-performance systems.
+                </p>
+
+                <div class="education-tags">
+                    <span>HPC</span>
+                    <span>Artificial Intelligence</span>
+                    <span>Parallel Computing</span>
+                    <span>Linux</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Certifications Section -->
+<section class="certifications-section" id="certifications">
+
+    <div class="section-heading">
+        <p class="section-label">MY LEARNING JOURNEY</p>
+        <h2>Certifications & <span>Achievements</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="certifications-grid">
+
+        <!-- Certification 1 -->
+        <div class="certification-card">
+            <div class="certificate-icon">🐍</div>
+
+            <h3>Python Programming</h3>
+
+            <p class="certificate-provider">
+                HackerRank
+            </p>
+
+            <p class="certificate-description">
+                Demonstrated programming knowledge and problem-solving
+                skills using Python.
+            </p>
+
+            <span class="certificate-category">Programming</span>
+        </div>
+
+        <!-- Certification 2 -->
+        <div class="certification-card">
+            <div class="certificate-icon">🗄️</div>
+
+            <h3>SQL Certification</h3>
+
+            <p class="certificate-provider">
+                HackerRank
+            </p>
+
+            <p class="certificate-description">
+                Demonstrated knowledge of SQL queries and database
+                concepts through practical coding challenges.
+            </p>
+
+            <span class="certificate-category">Database</span>
+        </div>
+
+        <!-- Certification 3 -->
+        <div class="certification-card">
+            <div class="certificate-icon">🌐</div>
+
+            <h3>Networking Virtual Internship</h3>
+
+            <p class="certificate-provider">
+                Juniper Networks
+            </p>
+
+            <p class="certificate-description">
+                Gained exposure to computer networking concepts
+                and networking technologies.
+            </p>
+
+            <span class="certificate-category">Networking</span>
+        </div>
+
+        <!-- Certification 4 -->
+        <div class="certification-card">
+            <div class="certificate-icon">🔐</div>
+
+            <h3>Cybersecurity Essentials</h3>
+
+            <p class="certificate-provider">
+                Cisco
+            </p>
+
+            <p class="certificate-description">
+                Learned foundational cybersecurity concepts,
+                security awareness and network protection.
+            </p>
+
+            <span class="certificate-category">Cybersecurity</span>
+        </div>
+
+    </div>
+
+    <!-- Coding Achievement -->
+    <div class="achievement-card">
+        <div class="achievement-icon">🏆</div>
+
+        <div>
+            <h3>Coding & Problem-Solving</h3>
+
+            <p>
+                Practiced 400+ coding problems across platforms
+                including HackerRank, LeetCode and CodeChef.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+
+    <div class="section-heading">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2>Contact <span>Me</span></h2>
+        <div class="heading-line"></div>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+
+            <h3>Let's Talk!</h3>
+
+            <p class="contact-intro">
+                I'm interested in software development opportunities,
+                collaborations and learning new technologies.
+                Feel free to connect with me.
+            </p>
+
+            <div class="contact-detail">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h4>Email</h4>
+                    <a href="mailto:utkarshapawar289@gmail.com">
+                        utkarshapawar289@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">💼</div>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <a href="https://www.linkedin.com/in/utkarsha-pawar-ab634a249/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit LinkedIn Profile
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">⌨</div>
+                <div>
+                    <h4>GitHub</h4>
+                    <a href="https://github.com/28UtkarshaPawar"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub Profile
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">📍</div>
+                <div>
+                    <h4>Location</h4>
+                    <p>Pune, Maharashtra, India</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Contact Form -->
+        <div class="contact-form-card">
+
+            <h3>Send Me a Message</h3>
+            {% if messages %}
+    {% for message in messages %}
+        <p class="form-message">{{ message }}</p>
+    {% endfor %}
+{% endif %}
+            <form id="contactForm"
+      method="POST"
+      action="{% url 'contact_submit' %}">
+
+    {% csrf_token %}
+
+                {% csrf_token %}
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text"
+                           id="subject"
+                           name="subject"
+                           placeholder="Enter subject"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+
+        navLinks.classList.toggle("active");
+
+        const isOpen = navLinks.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.innerHTML = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.innerHTML = "☰";
+
+        });
+
+    });
+    // ACTIVE NAVIGATION LINK
+
+const sections = document.querySelectorAll("section");
+const navItems = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", function () {
+
+    let currentSection = "";
+
+    sections.forEach(function (section) {
+
+        const sectionTop = section.offsetTop;
+
+        if (window.scrollY >= sectionTop - 150) {
+            currentSection = section.getAttribute("id");
+        }
+
+    });
+
+    navItems.forEach(function (link) {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + currentSection) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+</script>
+</body>
+</html>
+
+
+

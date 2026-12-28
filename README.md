@@ -4,6 +4,10 @@ Welcome to my personal portfolio repository!
 
 I am a Computer Engineering graduate and currently pursuing the **CDAC High Performance Computing and Artificial Intelligence (HPC-AI)** program.
 
+## Portfolio Preview
+
+![Portfolio Homepage](portfolio-preview.png)
+
 ## About Me
 
 I am an aspiring Software Developer interested in Python development, Backend Development, Artificial Intelligence, and High Performance Computing. I enjoy learning new technologies and building practical projects.
